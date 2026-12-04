@@ -49,10 +49,6 @@ O processo de design contempla:
 - Definição de cores, tipografia e composição dos elementos da interface.
 - Busca por consistência visual e facilidade de utilização.
 
-**Ferramenta principal:** Figma.
-
-*[Adicionar aqui imagens dos protótipos, telas e elementos da identidade visual.]*
-
 ## Problema que busco resolver
 
 - **Participação desigual:** algumas pessoas dominam as discussões, enquanto outras têm dificuldade para contribuir.
